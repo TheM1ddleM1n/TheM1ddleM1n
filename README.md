@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>Self-taught developer focused on automation, tooling, and building things that actually get used.</sub>
+<sub>Self-taught developer focused on automation and building things that actually get used.</sub>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1500&color=00FFB3&center=true&vCenter=true&width=900&lines=%F0%9F%91%8B+Hello+Everyone!+TheM1ddleM1n+Here!;%F0%9F%92%BB+Full-Stack+Developer;%F0%9F%90%8D+Python+Automation+Expert;%F0%9F%9A%80+Turning+Ideas+Into+Code;%E2%9C%A8+Open+to+Collaborations" />
@@ -48,7 +48,6 @@ The greatest Miniblox Client of all time always getting improved to stand out fr
 ---
 
 ### Please help me reach 1000 followers!
-
 [![Followers](https://img.shields.io/github/followers/TheM1ddleM1n?label=Followers&style=flat-square&color=6EB891)](https://github.com/TheM1ddleM1n?tab=followers)
 
 ---
@@ -69,5 +68,4 @@ The greatest Miniblox Client of all time always getting improved to stand out fr
 ---
 
 ## Contribution Activity
-
 ![Pacman Graph](https://raw.githubusercontent.com/TheM1ddleM1n/TheM1ddleM1n/output/pacman-contribution-graph.svg)
