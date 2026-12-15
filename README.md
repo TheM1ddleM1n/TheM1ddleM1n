@@ -14,6 +14,7 @@ I'm a self-taught developer with a passion for automation, game modding, and bui
 
 [![Profile Views](https://komarev.com/ghpvc/?username=TheM1ddleM1n&color=6EB891&style=flat-square&label=Views)](https://github.com/TheM1ddleM1n)
 [![Stars](https://img.shields.io/github/stars/TheM1ddleM1n?label=Stars&style=flat-square&color=6EB891)](https://github.com/TheM1ddleM1n?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/TheM1ddleM1n?label=Followers&style=flat-square&color=6EB891)](https://github.com/TheM1ddleM1n?tab=followers)
 
 </div>
 
@@ -44,11 +45,6 @@ A terminal-based racing game built in collaboration with [VIDAKHOSHPEY22](https:
 ### [Unverified V2](https://github.com/wytlines100/UnverifiedV2)
 The greatest Miniblox Client of all time always getting improved to stand out from others!
 > `Javascript` · `Tampermonkey` · `Collab` · `Client Framework`
-
----
-
-### Please help me reach 1000 followers!
-[![Followers](https://img.shields.io/github/followers/TheM1ddleM1n?label=Followers&style=flat-square&color=6EB891)](https://github.com/TheM1ddleM1n?tab=followers)
 
 ---
 
