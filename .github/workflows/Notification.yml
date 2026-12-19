@@ -2,7 +2,7 @@ name: Mark Notification
 
 on:
   schedule:
-    - cron: '0 0 */20 * *'
+    - cron: '0 0 1,15 * *'
   workflow_dispatch:
 
 jobs:
@@ -18,7 +18,7 @@ jobs:
           RESPONSE=$(curl -fsS \
             -H "Authorization: Bearer $GITHUB_TOKEN" \
             -H "Accept: application/vnd.github+json" \
-            https://api.github.com/notifications)
+            "https://api.github.com/notifications?per_page=50")
           COUNT=$(jq 'length' <<< "$RESPONSE")
           echo "count=$COUNT" >> "$GITHUB_OUTPUT"
 
